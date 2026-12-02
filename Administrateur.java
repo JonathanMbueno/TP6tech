@@ -4,7 +4,7 @@ public class Administrateur {
 	private Stock stock;
 
     public Administrateur(String nom, int age) {
-        super( );
+        super(nom,age );
         this.stock = new Stock();
     }
 
