@@ -9,7 +9,7 @@ public class Administrateur {
     }
 
     public Administrateur(String nom, int age, Stock stock) {
-        super();
+        super(nom,age);
         this.stock = stock;
     }
 
